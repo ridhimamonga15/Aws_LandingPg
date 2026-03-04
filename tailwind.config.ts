@@ -9,8 +9,21 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        background: "#0B0F19",
+        surface: "#121826",
+        primary: "#4F46E5",
+        "text-primary": "#F9FAFB",
+        "text-secondary": "#9CA3AF",
+      },
+      maxWidth: {
+        container: "1200px",
+      },
+      padding: {
+        section: "100px",
+        card: "24px",
+      },
+      borderRadius: {
+        card: "16px",
       },
     },
   },
